@@ -62,7 +62,12 @@ class HMMCM1 implements FromView, WithEvents, WithDrawings//, ShouldAutoSize
         ];
 
         $array4 = [
-            "M/V HMM GARNET", "M/V HMM PERIDOT"
+            "M/V HMM GARNET"
+        ];
+
+        //same with 4 but all caps
+        $array5 = [ 
+            "M/V HMM PERIDOT"
         ];
 
         // "M/V HMM PRIDE" | NASA HMCM1V2
@@ -94,7 +99,15 @@ class HMMCM1 implements FromView, WithEvents, WithDrawings//, ShouldAutoSize
         elseif(in_array($applicant->vessel->name, $array4)){
             $this->shipowner['company'] = "HMM Company Limited";
             $this->shipowner['president'] = "CHOI WONHYOK";
-            $this->shipowner['address'] = "742, Jungang-daero, Busanjin-gu, Busan, Korea";
+            $this->shipowner['address'] = "742 Jungang-daero, Busanjin-gu, Busan, Republic of Korea";
+
+            $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
+            $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
+        }
+        elseif(in_array($applicant->vessel->name, $array4)){
+            $this->shipowner['company'] = "HMM Company Limited";
+            $this->shipowner['president'] = "CHOI WONHYOK";
+            $this->shipowner['address'] = "742 JUNGANG-DAERO, BUSANJIN-GU, BUSAN, REPUBLIC OF KOREA";
 
             $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
             $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
