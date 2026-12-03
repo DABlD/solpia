@@ -58,11 +58,11 @@ class HMMCM1 implements FromView, WithEvents, WithDrawings//, ShouldAutoSize
         $array3 = [
             "M/V HMM AQUAMARINE", "M/V HMM DIAMOND", "M/V HMM OPAL", "M/V HMM SAPPHIRE",
 
-            "M/V HMM PERIDOT", "M/V HMM VICTORY", "M/V HMM ST. PETERSBURG",
+            "M/V HMM VICTORY", "M/V HMM ST. PETERSBURG",
         ];
 
         $array4 = [
-            "M/V HMM GARNET"
+            "M/V HMM GARNET", "M/V HMM PERIDOT"
         ];
 
         // "M/V HMM PRIDE" | NASA HMCM1V2
