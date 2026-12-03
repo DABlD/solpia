@@ -19,19 +19,25 @@ class HMMCM1 implements FromView, WithEvents, WithDrawings//, ShouldAutoSize
         $this->shipmanager   = [];
 
         $array1 = [
-            "M/V HMM LE HAVRE",
-            "M/V HMM GDANSK",
-            "M/V HMM OSLO",
-            "M/V HMM SOUTHAMPTON",
-            "M/V HYUNDAI GRACE",
-            "M/V HYUNDAI UNITY",
-            "M/V HMM COLOMBO",
-            'M/V HMM JAKARTA',
-            'M/V HMM TACOMA',
-            "M/V HMM GOODWILL",
-        ];
+            // "M/V HMM LE HAVRE",
+            // "M/V HMM OSLO",
+            // "M/V HMM SOUTHAMPTON",
+            // "M/V HYUNDAI GRACE",
+            // "M/V HYUNDAI UNITY",
+            // 'M/V HMM JAKARTA',
+            // 'M/V HMM TACOMA',
 
-        $array2 = [
+            "M/V HMM COLOMBO",
+            "M/V HMM GDANSK",
+            "M/V HMM GOODWILL",
+            "M/V HMM PERIDOT",
+            "M/V HMM GARNET",
+            "M/V HMM VICTORY", 
+            "M/V HMM ST. PETERSBURG",
+            "M/V HMM AQUAMARINE", 
+            "M/V HMM DIAMOND", 
+            "M/V HMM OPAL", 
+            "M/V HMM SAPPHIRE",
             "M/V HMM ALGECIRAS",
             "M/V HMM HAMBURG",
             "M/V HYUNDAI BRAVE",
@@ -49,62 +55,51 @@ class HMMCM1 implements FromView, WithEvents, WithDrawings//, ShouldAutoSize
             "M/V HMM LIME",
             "M/V HMM JADE",
             "M/V HMM BANGKOK",
-
             "M/V HMM COPENHAGEN",
         ];
 
-        //8828, 8827, 9539, 9564, 9605, 9617, 9633
+        // $array2 = [
+        //     "M/V HMM ALGECIRAS",
+        //     "M/V HMM HAMBURG",
+        //     "M/V HYUNDAI BRAVE",
+        //     "M/V HYUNDAI COURAGE",
+        //     "M/V HYUNDAI FAITH",
+        //     "M/V HYUNDAI FORCE",
+        //     'M/V HMM IVY',
+        //     'M/V HMM CLOVER',
 
-        $array3 = [
-            "M/V HMM AQUAMARINE", "M/V HMM DIAMOND", "M/V HMM OPAL", "M/V HMM SAPPHIRE",
+        //     "M/V HMM FOREST",
+        //     "M/V HMM GREEN",
+        //     'M/V HMM JUNIPER',
+        //     'M/V HMM LEAF',
+        //     "M/V HMM SAGE",
+        //     "M/V HMM LIME",
+        //     "M/V HMM JADE",
+        //     "M/V HMM BANGKOK",
 
-            "M/V HMM VICTORY", "M/V HMM ST. PETERSBURG",
-        ];
+        //     "M/V HMM COPENHAGEN",
+        // ];
 
-        $array4 = [
-            "M/V HMM GARNET"
-        ];
+        // //8828, 8827, 9539, 9564, 9605, 9617, 9633
 
-        //same with 4 but all caps
-        $array5 = [ 
-            "M/V HMM PERIDOT"
-        ];
+        // $array3 = [
+        //     "M/V HMM AQUAMARINE", "M/V HMM DIAMOND", "M/V HMM OPAL", "M/V HMM SAPPHIRE",
+
+        //     "M/V HMM VICTORY", "M/V HMM ST. PETERSBURG",
+        // ];
+
+        // $array4 = [
+        //     "M/V HMM GARNET"
+        // ];
+
+        // //same with 4 but all caps
+        // $array5 = [ 
+        //     "M/V HMM PERIDOT"
+        // ];
 
         // "M/V HMM PRIDE" | NASA HMCM1V2
 
         if(in_array($applicant->vessel->name, $array1)){
-            $this->shipowner['company'] = "HMM Company Limited";
-            $this->shipowner['president'] = "CHOI WONHYOK";
-            $this->shipowner['address'] = "TOWER 1, PARC.1, 108, YEOUI-DAERO, YEONGDEUNGPO-GU, SEOUL, REPUBLIC OF KOREA";
-
-            $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
-            $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
-        }
-        elseif(in_array($applicant->vessel->name, $array2)){
-            $this->shipowner['company'] = "HMM Company Limited";
-            $this->shipowner['president'] = "CHOI WONHYOK";
-            $this->shipowner['address'] = "244, Jungang-daero, Dong-gu, Busan, Republic of Korea";
-
-            $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
-            $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
-        }
-        elseif(in_array($applicant->vessel->name, $array3)){
-            $this->shipowner['company'] = "HMM Company Limited";
-            $this->shipowner['president'] = "CHOI WONHYOK";
-            $this->shipowner['address'] = "244, Jungang-daero, Dong-gu, Busan, Republic of Korea";
-
-            $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
-            $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
-        }
-        elseif(in_array($applicant->vessel->name, $array4)){
-            $this->shipowner['company'] = "HMM Company Limited";
-            $this->shipowner['president'] = "CHOI WONHYOK";
-            $this->shipowner['address'] = "742 Jungang-daero, Busanjin-gu, Busan, Republic of Korea";
-
-            $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
-            $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
-        }
-        elseif(in_array($applicant->vessel->name, $array5)){
             $this->shipowner['company'] = "HMM Company Limited";
             $this->shipowner['president'] = "CHOI WONHYOK";
             $this->shipowner['address'] = "742 JUNGANG-DAERO, BUSANJIN-GU, BUSAN, REPUBLIC OF KOREA";
@@ -112,6 +107,46 @@ class HMMCM1 implements FromView, WithEvents, WithDrawings//, ShouldAutoSize
             $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
             $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
         }
+        // if(in_array($applicant->vessel->name, $array1)){
+        //     $this->shipowner['company'] = "HMM Company Limited";
+        //     $this->shipowner['president'] = "CHOI WONHYOK";
+        //     $this->shipowner['address'] = "TOWER 1, PARC.1, 108, YEOUI-DAERO, YEONGDEUNGPO-GU, SEOUL, REPUBLIC OF KOREA";
+
+        //     $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
+        //     $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
+        // }
+        // elseif(in_array($applicant->vessel->name, $array2)){
+        //     $this->shipowner['company'] = "HMM Company Limited";
+        //     $this->shipowner['president'] = "CHOI WONHYOK";
+        //     $this->shipowner['address'] = "244, Jungang-daero, Dong-gu, Busan, Republic of Korea";
+
+        //     $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
+        //     $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
+        // }
+        // elseif(in_array($applicant->vessel->name, $array3)){
+        //     $this->shipowner['company'] = "HMM Company Limited";
+        //     $this->shipowner['president'] = "CHOI WONHYOK";
+        //     $this->shipowner['address'] = "244, Jungang-daero, Dong-gu, Busan, Republic of Korea";
+
+        //     $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
+        //     $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
+        // }
+        // elseif(in_array($applicant->vessel->name, $array4)){
+        //     $this->shipowner['company'] = "HMM Company Limited";
+        //     $this->shipowner['president'] = "CHOI WONHYOK";
+        //     $this->shipowner['address'] = "742 Jungang-daero, Busanjin-gu, Busan, Republic of Korea";
+
+        //     $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
+        //     $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
+        // }
+        // elseif(in_array($applicant->vessel->name, $array5)){
+        //     $this->shipowner['company'] = "HMM Company Limited";
+        //     $this->shipowner['president'] = "CHOI WONHYOK";
+        //     $this->shipowner['address'] = "742 JUNGANG-DAERO, BUSANJIN-GU, BUSAN, REPUBLIC OF KOREA";
+
+        //     $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
+        //     $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
+        // }
 
         $noFooter = [
             "M/V HYUNDAI COURAGE", "M/V HYUNDAI BRAVE", "M/V HYUNDAI FAITH", "M/V HYUNDAI FORCE", "M/V HMM SAGE", "M/V HMM GREEN", "M/V HMM FOREST",
