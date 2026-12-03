@@ -104,7 +104,7 @@ class HMMCM1 implements FromView, WithEvents, WithDrawings//, ShouldAutoSize
             $this->shipmanager['company'] = "HMM Ocean Service Co., Ltd.";
             $this->shipmanager['address'] = "63, JUNGANG-DAERO, JUNG-GU, BUSAN, REPUBLIC OF KOREA";
         }
-        elseif(in_array($applicant->vessel->name, $array4)){
+        elseif(in_array($applicant->vessel->name, $array5)){
             $this->shipowner['company'] = "HMM Company Limited";
             $this->shipowner['president'] = "CHOI WONHYOK";
             $this->shipowner['address'] = "742 JUNGANG-DAERO, BUSANJIN-GU, BUSAN, REPUBLIC OF KOREA";
