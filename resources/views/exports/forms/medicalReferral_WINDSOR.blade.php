@@ -189,7 +189,7 @@
 		</td>
 		<td style="width: 20%">Passport Number:</td>
 		<td style="width: 30%; font-size: 12px; border-bottom: 1px solid black; text-align: center;">
-			<span style="color: blue; font-weight: bold;">{{ $pp->number }}</span>
+			<span style="color: blue; font-weight: bold;">{{ $pp->number ?? "" }}</span>
 		</td>
 	</tr>
 </table>
@@ -198,7 +198,7 @@
 	<tr>
 		<td style="width: 50%;">Seaman's Book Number:</td>
 		<td style="width: 50%; font-size: 12px; border-bottom: 1px solid black; text-align: center;">
-			<span style="color: blue; font-weight: bold;">{{ $sb->number }}</span>
+			<span style="color: blue; font-weight: bold;">{{ $sb->number ?? "" }}</span>
 		</td>
 	</tr>
 </table>
