@@ -32,7 +32,7 @@ class HMMCM2 implements FromView, WithEvents, WithDrawings//, ShouldAutoSize
         ];
 
         $array3 = [
-            "M/V ATLANTIC AFFINITY", "M/V ATLANTIC BONANZA", "M/V PACIFIC CHAMP", "M/V OCEAN FLORA", "M/V HYUNDAI ANTWERP","M/V HYUNDAI ULSAN", "M/V HMM NABI"
+            "M/V ATLANTIC AFFINITY", "M/V ATLANTIC BONANZA", "M/V PACIFIC CHAMP", "M/V OCEAN FLORA", "M/V HYUNDAI ANTWERP","M/V HYUNDAI ULSAN", "M/V HMM NABI", "M/V OCEAN ISHTAR"
         ];
 
         if(in_array($applicant->vessel->name, $array1)){
